@@ -15,6 +15,7 @@ A curated list of links to miniquad/macroquad-related code & resources.
 
 ### Games: On top of macroquad
 
+- [D'Artagnan](https://play.google.com/store/apps/details?id=com.Gunfighters.dArtagnan) - a probabilistic multiplayer battle royale.
 - [Rusty Demon Attack](https://github.com/TanTanDev/rusty_demon_attack) - game inspired by the classic atari game: demon attack.
 - [Zemeroth](https://github.com/ozkriff/zemeroth) - turn-based hexagonal tactical game.
 - [Fish Game](https://github.com/heroiclabs/fishgame-macroquad) - online multiplayer game, created as a demonstration of [Nakama](https://heroiclabs.com/), an open-source scalable game server.
